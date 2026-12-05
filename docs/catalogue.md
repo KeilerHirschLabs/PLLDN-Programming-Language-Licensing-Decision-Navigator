@@ -1,6 +1,6 @@
 # Catalogue navigation
 
-[Languages](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=languages#catalog) · [Licenses](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=licenses#catalog)
+[Languages](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=languages#catalog) · [Licenses](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=licenses#catalog)
 
 The catalogue contains all 194 pinned language identities and 714 license identities in the normal results. Search matches names and SPDX identifiers. Results are sorted A–Z or Z–A and paged in groups of 60 with **Show more**.
 
@@ -18,11 +18,11 @@ Use **Link to this view** to copy or open the current search, status, sorting, v
 
 Examples:
 
-- [Rust Editorial profile](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?profile=language.rust#catalog)
-- [MIT Editorial profile](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?profile=license.mit#catalog)
-- [Agda profile · assessments pending](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?candidate=candidate.language.61676461#catalog)
-- [Artistic-2.0 profile · assessments pending](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?candidate=candidate.license.artistic-2.0#catalog)
-- [Shared Agda search](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=languages&q=Agda&status=unassessed#catalog)
+- [Rust Editorial profile](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?profile=language.rust#catalog)
+- [MIT Editorial profile](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?profile=license.mit#catalog)
+- [Agda profile · assessments pending](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?candidate=candidate.language.61676461#catalog)
+- [Artistic-2.0 profile · assessments pending](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?candidate=candidate.license.artistic-2.0#catalog)
+- [Shared Agda search](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=languages&q=Agda&status=unassessed#catalog)
 
 Only existing pinned candidate IDs and known Editorial profile IDs resolve. Unknown URL parameters cannot create profiles or assessments.
 

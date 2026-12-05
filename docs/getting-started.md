@@ -2,11 +2,11 @@
 
 PLLDN runs in a browser. No installation, account, API key, or external language model is required.
 
-[Open PLLDN](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/)
+[Open PLLDN](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/)
 
 ## Explore the catalogues
 
-1. Open [Languages](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=languages#catalog) or [Licenses](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=licenses#catalog).
+1. Open [Languages](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=languages#catalog) or [Licenses](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=licenses#catalog).
 2. Search by name or SPDX identifier; use filters to narrow the results.
 3. Open a profile, compare options, or share **Link to this view**.
 

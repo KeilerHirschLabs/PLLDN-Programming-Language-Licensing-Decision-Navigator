@@ -6,9 +6,9 @@
 
 **Choose a language. Understand the licence. Defend the trade-off.**
 
-**Use it now:** [Open PLLDN on GitHub Pages →](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/)
+**Use it now:** [Open PLLDN on GitHub Pages →](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/)
 
-[![PLLDN — Filter. Compare. Decide.](docs/assets/plldn-readme-hero.webp)](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/)
+[![PLLDN — Filter. Compare. Decide.](docs/assets/plldn-readme-hero.webp)](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/)
 
 *Free browser app. No account, installation, API key or LLM required.*
 
@@ -24,7 +24,7 @@ The Preview navigator covers **35 languages, 32 licenses, and 30 use-case guides
 
 ## Quick start
 
-[Browse languages](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=languages#catalog) · [Browse licences](https://keilerhirsch.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=licenses#catalog) · [Getting started](docs/getting-started.md)
+[Browse languages](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=languages#catalog) · [Browse licences](https://keilerhirschlabs.github.io/PLLDN-Programming-Language-Licensing-Decision-Navigator/?catalog=licenses#catalog) · [Getting started](docs/getting-started.md)
 
 ## Under the hood
 

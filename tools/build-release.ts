@@ -247,6 +247,14 @@ async function pagesArchive(
       if (!bytes) throw new Error(`Missing Pages file: ${name}`);
       await writeFile(join(dir, name), bytes);
     }
+    // Include the full license without changing the Pages runtime file set.
+    const license = await readFile(resolve(repoRoot, "LICENSE"));
+    const canonicalLicense = await readFile(
+      resolve(repoRoot, "LICENSES/EUPL-1.2.txt"),
+    );
+    if (!equalBuffers(license, canonicalLicense))
+      throw new Error("Release license text mismatch");
+    await writeFile(join(dir, "LICENSE"), license);
     const first = await buildDeterministicTarGz(dir, epochSeconds);
     const second = await buildDeterministicTarGz(dir, epochSeconds);
     if (!equalBuffers(first, second))

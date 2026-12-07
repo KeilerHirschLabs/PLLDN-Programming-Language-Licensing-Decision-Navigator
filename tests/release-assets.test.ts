@@ -5,6 +5,7 @@ import { mkdtemp, readdir, readFile, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import test from "node:test";
+import { gunzipSync } from "node:zlib";
 import {
   buildRelease,
   createSha256Sums,
@@ -98,6 +99,16 @@ test("buildRelease produces the exact six public assets and bound evidence", asy
     assert.equal(evidence.target_commit_sha, TARGET);
     assert.equal(evidence.source_tree_sha256, SOURCE);
     assert.equal(evidence.immutable_release_requirement, "required");
+    const archive = await readFile(
+      join(dir, "public/plldn-v0.0.1-beta.1-pages.tar.gz"),
+    );
+    const tar = gunzipSync(archive);
+    const license = await readFile(new URL("../LICENSE", import.meta.url));
+    assert.equal(tar.subarray(0, 7).toString("ascii"), "LICENSE");
+    assert.equal(tar[7], 0);
+    const length = Number.parseInt(tar.subarray(124, 136).toString("ascii"), 8);
+    assert.equal(length, license.length);
+    assert.deepEqual(tar.subarray(512, 512 + length), license);
   });
 });
 test("release evidence and publication manifest are byte deterministic", async () => {
